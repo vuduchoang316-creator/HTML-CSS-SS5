@@ -1,0 +1,39 @@
+table, th, td {
+   
+    border: 1px solid rgb(234, 230, 230);
+    border-collapse: collapse;
+    padding: auto;
+    text-align: center;
+    margin: auto;
+}
+th, td {
+    padding: 10px;
+}
+.view{
+    background-color: #28A745;
+    color: white;
+    border: none;
+}
+.update{
+    background-color: #FFC009;
+    color: black;
+    border: none;
+}
+.delete{
+    background-color: #DC3545;
+    color: white;
+    border: none;
+}
+.tr2{
+    background-color: #027BFF;
+    color: white;
+}
+.tr1{
+    background-color: #F4F4F4;
+}
+.th1{
+    font-size: 24px;
+}
+.tb1{
+    background-color: #F4F4F4;
+}

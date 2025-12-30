@@ -1,0 +1,14 @@
+
+table{
+    padding: auto;
+    margin: auto;
+    width: 70%;
+}
+ table,th,td{
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid rgb(245, 241, 241);
+}
+th,td{
+    padding: 10px;
+}
